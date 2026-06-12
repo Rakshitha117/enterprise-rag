@@ -1,0 +1,7 @@
+[
+  {
+    "question": "How many annual leave days do employees receive?",
+    "expected_answer": "25 annual leave days",
+    "expected_source": "leave_policy.md"
+  }
+]
